@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+numpy
+opencv-python-headless
+torch
+torchvision
+transformers
+easyocr
+ultralytics
+python-multipart

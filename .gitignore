@@ -1,0 +1,17 @@
+# Backend
+Backend/venv/
+Backend/__pycache__/
+Backend/app/**/__pycache__/
+Backend/*.log
+Backend/*.db
+Backend/.pytest_cache/
+
+# Frontend
+Frontend/node_modules/
+Frontend/dist/
+Frontend/*.log
+Frontend/node_modules/.vite/
+
+# Common
+.DS_Store
+Thumbs.db
